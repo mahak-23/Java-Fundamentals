@@ -36,6 +36,8 @@ This workspace is organized by topic and covers Java fundamentals, object-orient
 | 23   | [23_concurrency_and_multithreading](23_concurrency_and_multithreading/)              | Threads, locks, executors, synchronization                 |
 | 24   | [24_jdbc_and_database_basics](24_jdbc_and_database_basics/)                          | JDBC and database fundamentals                             |
 | 25   | [25_design_patterns_and_system_design](25_design_patterns_and_system_design/)        | Design patterns, LLD, HLD, system design prep              |
+| 26   | [26_ai_text_to_diagram](26_ai_text_to_diagram/)                                      | AI-assisted Mermaid diagrams and diagram maintenance      |
+| 27   | [27_advanced_string_algorithms](27_advanced_string_algorithms/)                      | Naive matching, KMP, rolling hash, and Z-algorithm       |
 
 ## Core topic areas
 
@@ -47,6 +49,7 @@ This workspace is organized by topic and covers Java fundamentals, object-orient
 - Concurrency basics
 - JDBC and database foundations
 - Design patterns and system design
+- AI-assisted diagramming with Mermaid
 
 ## Recommended study sequence
 
