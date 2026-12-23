@@ -31,13 +31,15 @@ This workspace is organized by topic and covers Java fundamentals, object-orient
 | 18   | [18_graphs](18_graphs/)                                                              | Graph traversal, MST, shortest paths, topological sort     |
 | 19   | [19_greedy_algorithms](19_greedy_algorithms/)                                        | Greedy strategies and proof ideas                          |
 | 20   | [20_dynamic_programming](20_dynamic_programming/)                                    | DP states, recurrence, optimization                        |
-| 21   | [21_bit_manipulation](21_bit_manipulation/)                                          | Bitwise operators, masks, XOR, toggling                    |
-| 22   | [22_algorithms_and_patterns](22_algorithms_and_patterns/)                            | Interview patterns and algorithm templates                 |
-| 23   | [23_concurrency_and_multithreading](23_concurrency_and_multithreading/)              | Threads, locks, executors, synchronization                 |
-| 24   | [24_jdbc_and_database_basics](24_jdbc_and_database_basics/)                          | JDBC and database fundamentals                             |
-| 25   | [25_design_patterns_and_system_design](25_design_patterns_and_system_design/)        | Design patterns, LLD, HLD, system design prep              |
-| 26   | [26_ai_text_to_diagram](26_ai_text_to_diagram/)                                      | AI-assisted Mermaid diagrams and diagram maintenance      |
-| 27   | [27_advanced_string_algorithms](27_advanced_string_algorithms/)                      | Naive matching, KMP, rolling hash, and Z-algorithm       |
+| 21   | [21_segment_trees_and_fenwick_trees](21_segment_trees_and_fenwick_trees/)            | Prefix sums, Fenwick trees, segment trees, lazy propagation |
+| 22   | [22_bit_manipulation](22_bit_manipulation/)                                          | Bitwise operators, masks, XOR, toggling                    |
+| 23   | [23_advanced_string_algorithms](23_advanced_string_algorithms/)                      | Naive matching, KMP, rolling hash, Z-algorithm             |
+| 24   | [24_algorithms_and_patterns](24_algorithms_and_patterns/)                            | Interview patterns and algorithm templates                  |
+| 25   | [25_concurrency_and_multithreading](25_concurrency_and_multithreading/)              | Threads, locks, executors, synchronization                 |
+| 26   | [26_jdbc_and_database_basics](26_jdbc_and_database_basics/)                          | JDBC and database fundamentals                             |
+| 27   | [27_design_patterns_and_system_design](27_design_patterns_and_system_design/)        | Design patterns, LLD, HLD, system design prep              |
+
+| 28   | [28_ai_text_to_diagram](28_ai_text_to_diagram/)                                      | AI-assisted Mermaid diagrams and diagram maintenance      |
 
 ## Core topic areas
 

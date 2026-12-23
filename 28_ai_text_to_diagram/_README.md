@@ -48,7 +48,7 @@ Choose a diagram by the question it should answer:
 | Sequence diagram | Messages exchanged between participants over time |
 | Flowchart | A process, decision, or control-flow path |
 
-The system-design module has more worked examples in [System Design Diagrams](../25_design_patterns_and_system_design/09_system_design_examples/SystemDesignDiagrams.md).
+The system-design module has more worked examples in [System Design Diagrams](../27_design_patterns_and_system_design/09_system_design_examples/SystemDesignDiagrams.md).
 
 ### Architecture diagram
 

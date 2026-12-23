@@ -587,7 +587,7 @@ The runnable [ECommerceCheckoutDemo.java](ECommerceCheckoutDemo.java) demonstrat
 From the repository root, compile and run it with:
 
 ```powershell
-javac -d out 25_design_patterns_and_system_design/18_e_commerce_system/ECommerceCheckoutDemo.java
+javac -d out 27_design_patterns_and_system_design/18_e_commerce_system/ECommerceCheckoutDemo.java
 java -cp out ECommerceCheckoutDemo
 ```
 
@@ -763,3 +763,4 @@ Reason about the mechanism and trade-off, not just the definition.
 | Design a product catalog and search                   | Product/variant/SKU model, canonical catalog database, denormalized search index, cache, and read replicas.  |
 | How do you recover a distributed checkout?            | Saga local steps, compensating actions, outbox/inbox, idempotent consumers, and repair workers.              |
 | Where do you need strong versus eventual consistency? | Strong decisions for stock/payment; bounded eventual consistency for search, recommendations, and analytics. |
+```

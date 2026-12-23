@@ -28,7 +28,7 @@ Use this index when you know what you want to practice but not which numbered mo
 
 ## Practice or review
 
-- [DSA code examples](../22_algorithms_and_patterns/README.md)
+- [DSA code examples](../24_algorithms_and_patterns/README.md)
 - [Java example catalog](reference_example_files/ExampleFiles.md)
 - [System design cheat sheet](reference_system_design_cheat_sheet/SystemDesignCheatSheet.md)
 - [Interview preparation for 3-4 years of experience](reference_interview_preparation/InterviewPreparation.md)

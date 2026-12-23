@@ -61,7 +61,7 @@ Practice material already in this repository:
 - [Trees](../../15_trees_and_traversals/_README.md) and [heaps](../../16_heaps/_README.md)
 - [Graphs](../../18_graphs/_README.md)
 - [Greedy algorithms](../../19_greedy_algorithms/_README.md) and [dynamic programming](../../20_dynamic_programming/_README.md)
-- [Algorithms and patterns](../../22_algorithms_and_patterns/README.md)
+- [Algorithms and patterns](../../24_algorithms_and_patterns/README.md)
 
 ## Java and backend fundamentals
 
